@@ -1,6 +1,6 @@
 # Status
 
-*Atualizado em 2026-09-30: C3b fechada. Próxima fatia: C4a.*
+*Atualizado em 2026-11-13: a fila parou. A C4a e a C4b foram para o vesk-app (P1b e P1c), que traz as 7 ferramentas para o vesklab.com na P1; a C5a, a C5b e a C6 saíram, porque o vesk-app faz o visual e o lançamento. Este repositório fica parado. Antes: C3b fechada em 2026-09-30.*
 
 ## 30/09/2026: C3b — do teste geo ao prior do MMM
 

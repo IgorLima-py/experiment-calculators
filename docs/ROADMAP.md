@@ -29,6 +29,10 @@ um nível de esforço acima**. Quem errou não foi o modelo, foi o orçamento de
 
 Estado: ✅ feito · 🚧 em obras · ⬜ não começou · 🔴 travado
 
+**Parada em 13/11/2026 (decisão do Igor).** A C4a e a C4b continuam no vesk-app, como P1b e P1c, depois de as 7
+ferramentas irem para o vesklab.com (P1 de lá). A C5a, a C5b e a C6 saíram: o vesk-app já faz o visual e o
+lançamento. Nenhuma fatia desta tabela abre mais aqui.
+
 | # | Chat | Perfil | Forma | Estado | Máquina | Depende de | Paralelo com | O que muda no dia seguinte |
 |---|---|---|---|---|---|---|---|---|
 | 1 | C1 — frases testadas e guarda do site | `dificil` | sessao | ✅ | qualquer | — | — | frase de julgamento errada e ferramenta esquecida no nav ou no sitemap quebram a bateria; as duas frases falsas do index saem do ar |

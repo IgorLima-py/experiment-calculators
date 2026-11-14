@@ -6,6 +6,7 @@
 > Quem lê: o hook de abertura do plugin `playbook` (`sessao-abre.ps1`), e o `/oi` quando não há hook.
 > Quem escreve: o `/tchau`, ao avançar o ponteiro, e o `/360`, ao desenhar o roadmap.
 
+# parada em 13/11/2026: a C4a e a C4b foram para o vesk-app (P1b e P1c), e a C5a a C6 saíram; nada abre aqui
 chat: C4a
 titulo: métrica contínua
 perfil: dificil
