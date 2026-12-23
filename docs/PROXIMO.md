@@ -11,7 +11,7 @@ chat: C4a
 titulo: métrica contínua
 perfil: dificil
 modelo: opus
-esforco: high
+esforco: low
 forma: sessao
 maquina: qualquer
 plan-mode: sim

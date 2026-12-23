@@ -16,12 +16,12 @@ perfil; nenhuma fatia escreve modelo e esforço direto.
 |---|---|---|---|
 | `leve`    | haiku  | low    | ler, resumir, exportar |
 | `ajuste`  | sonnet | low    | corrigir texto, renomear, uma conta só |
-| `padrao`  | sonnet | medium | fatia mecânica, tela, worker, chamada de rede |
-| `dificil` | opus   | high   | schema, serviço de fundo, quebrar arquivo, fórmula nova com validação |
-| `replan`  | opus   | xhigh  | replanejar, pesquisar frente nova, decidir escopo |
+| `padrao`  | sonnet | low | fatia mecânica, tela, worker, chamada de rede |
+| `dificil` | opus   | low    | schema, serviço de fundo, quebrar arquivo, fórmula nova com validação |
+| `replan`  | opus   | high   | replanejar, pesquisar frente nova, decidir escopo |
 
 **Regra de correção:** consertar o que uma fatia entregou errado usa **o modelo daquela fatia e
-um nível de esforço acima**. Quem errou não foi o modelo, foi o orçamento de pensar.
+um nível de esforço acima**. Quem errou não foi o modelo, foi o orçamento de pensar. As exceções: Sonnet errou, refaz em **opus/low**; o `dificil` errou em low, refaz em **high**.
 
 ---
 
@@ -252,7 +252,7 @@ fixa; a função da frase e os casos; casos de casamento de momentos no `referen
 
 ### C4a — métrica contínua
 
-`dificil` · opus · high · forma: sessao · máquina: qualquer · plan mode: sim · contexto: limpo antes
+`dificil` · opus · low · forma: sessao · máquina: qualquer · plan mode: sim · contexto: limpo antes
 
 **persona:** quem leva a suíte além da taxa de conversão: receita por usuário e ticket médio,
 planejados e lidos com o mesmo rigor.
@@ -303,7 +303,7 @@ próprios (`reference_tool1_mean.json` e afins), com os checks estendidos; a se�
 
 ### C4b — split desigual, A/B/n e CUPED no tamanho de amostra
 
-`dificil` · opus · high · forma: sessao · máquina: qualquer · plan mode: não · contexto: limpo antes
+`dificil` · opus · low · forma: sessao · máquina: qualquer · plan mode: não · contexto: limpo antes
 
 **persona:** quem faz o tamanho de amostra aguentar o teste de verdade: split 90/10, três ou
 mais braços, e a redução de variância que o CUPED compra.
@@ -342,7 +342,7 @@ próprios; a seção no `RESULTS.md` e a página de validação regerada.
 
 ### C5a — sistema visual e landing
 
-`dificil` · opus · high · forma: sessao · máquina: Karen · plan mode: sim · contexto: limpo antes
+`dificil` · opus · low · forma: sessao · máquina: Karen · plan mode: sim · contexto: limpo antes
 
 **persona:** diretor de design que sabe que isto é uma ferramenta: identidade própria, sem
 enfeite que custe velocidade ou confiança.
@@ -392,7 +392,7 @@ redesenhados; `assets/favicon.svg` no sistema; fonte, se houver, auto-hospedada 
 
 ### C5b — as ferramentas no sistema novo
 
-`padrao` · sonnet · medium · forma: sessao · máquina: Karen · plan mode: não · contexto: limpo antes
+`padrao` · sonnet · low · forma: sessao · máquina: Karen · plan mode: não · contexto: limpo antes
 
 **persona:** quem aplica um sistema de design pronto a sete páginas sem reinventá-lo em nenhuma.
 **entra:** `DESIGN.md`, `PRODUCT.md`, `assets/style.css` (da C5a); `tools/*.html`;
@@ -432,7 +432,7 @@ iguais; a simulação do peeking mostrando uma estimativa sem clique.
 
 ### C6 — lançamento
 
-`padrao` · sonnet · medium · forma: sessao · máquina: qualquer · plan mode: não · contexto: limpo antes
+`padrao` · sonnet · low · forma: sessao · máquina: qualquer · plan mode: não · contexto: limpo antes
 
 **persona:** quem prepara a vitrine e entrega os rascunhos: o Igor publica.
 **entra:** `README.md`, `index.html`, `sitemap.xml`, `docs/HOW-THIS-WAS-BUILT.md`;
