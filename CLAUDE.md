@@ -6,7 +6,7 @@ de julgamento sobre o que o número significa e o que o invalidaria.
 
 ## Regras que valem sempre
 
-- **Este repositório nasceu privado mas VAI ser público — com o histórico inteiro.**
+- **Este repositório nasceu privado e já é público — com o histórico inteiro.**
   Todo commit, desde o primeiro, precisa passar no teste: *"isto pode ser lido por
   qualquer pessoa, para sempre?"* Se não pode, não entra.
 - **Só dado público.** Nenhum dado, número ou método de qualquer empregador — atual ou
@@ -38,8 +38,8 @@ bateria: node validation\check_core.js && node validation\check_tool1.js && node
 ## O que roda onde
 
 Qualquer máquina — é site estático (testar local com `python -m http.server` serve).
-Sessão na nuvem funciona bem. GitHub Pages só liga quando o repo virar público
-(conta free) — desenvolve privado, o Igor vira a chave quando estiver pronto.
+Sessão na nuvem funciona bem. O GitHub Pages publica a `main`: o que sobe para ela
+vai ao ar.
 
 ## O plano
 
@@ -47,6 +47,9 @@ A v1 (`BRIEF.md` + `docs/PLAN.md`) está no ar desde 24/09/2026. A v2 mora em
 `docs/ROADMAP.md` (a fila, uma fatia por sessão, com o `verificar:` de cada uma) e o
 `docs/PROXIMO.md` aponta a próxima fatia. `docs/DESVIOS.md` registra quando o perfil
 planejado errou.
+
+**A fila está parada desde 13/11/2026** (motivo no topo do `docs/STATUS.md`): o
+`docs/PROXIMO.md` ainda cita a última fatia, mas ela não se abre aqui sem o Igor pedir.
 
 ## Ao abrir a sessão
 
